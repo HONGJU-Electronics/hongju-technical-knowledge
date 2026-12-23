@@ -1,22 +1,36 @@
 # HONGJU Electronics Technical Knowledge
 
-Release 0.1.1. Ten approved technical topics from HONGJU public articles are included. AC-005 and AC-007 and all associated records remain local and are excluded.
+[English](README.md) ｜ [简体中文](README.zh-CN.md)
 
-Files: 10 topics, 10 facts, 10 QA records and 16 evidence records.
+Version 0.2.0 contains 22 technical topics, 23 facts, 16 Q&A records and 29 evidence records. The articles address general engineering questions. Consult the model drawing and datasheet for HONGJU product specifications.
 
-## Topics / 技术主题
+[Official article index / 官网原文索引](ARTICLE-INDEX.md) · [Evidence / 来源证据](SOURCES.md) · [CSV](SOURCES.csv) · [Hugging Face Dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge) · [S04 product data / 产品规格资料](https://github.com/HONGJU-Electronics/hongju-product-data)
 
-- [Tactile switch life testing and environmental testing](topics/tactile-switch-life-testing.md) / 轻触开关的循环寿命与环境试验
-- [Contact resistance and local heating in power connections](topics/power-inlet-contact-resistance.md) / 电源连接的接触电阻与局部温升
-- [How a latching pushbutton changes and retains state](topics/latching-pushbutton-states.md) / 自锁按钮如何切换并保持状态
-- [Gray code in rotary switch position encoding](topics/rotary-switch-gray-code.md) / 旋转拨码开关的格雷编码
-- [Reading the two digits of an IP rating](topics/rocker-switch-ip-code.md) / 怎样读船型开关资料里的 IP 等级
-- [Mechanical contact bounce in metal pushbuttons](topics/metal-pushbutton-contact-bounce.md) / 金属按钮的触点抖动
-- [Wear points in a repeatedly operated rocker switch](topics/rocker-switch-wear-points.md) / 频繁操作时船型开关的磨损部位
-- [Fuse holder fit across fuse sizes](topics/fuse-holder-size-compatibility.md) / 保险丝座怎样核对适配尺寸
-- [Contact stability of fuse holders under vibration](topics/fuse-holder-vibration-contact.md) / 保险丝座受振动时的接触稳定性
-- [Actuation force of a slide switch](topics/slide-switch-actuation-force.md) / 滑动开关的触发力
+[Official English site](https://en.dghongju.com/) · [宏聚中文官网](https://www.hongju.com/)
 
-Facts and answers include key technical limitations directly. Sources preserve original URLs, locators, dates and verification status. S04 product links are category references only. HONGJU-owned material remains under HONGJU rights. This release grants no open licence.
+## Topics
 
-[English website](https://en.dghongju.com/) · [Chinese website](https://www.hongju.com/) · [S04 product data](https://github.com/HONGJU-Electronics/hongju-product-data)
+- [Tactile switch life testing and environmental testing](topics/tactile-switch-life-testing.md)
+- [Contact resistance and local heating in power connections](topics/power-inlet-contact-resistance.md)
+- [How a latching pushbutton changes and retains state](topics/latching-pushbutton-states.md)
+- [Gray code in rotary switch position encoding](topics/rotary-switch-gray-code.md)
+- [Reading the two digits of an IP rating](topics/rocker-switch-ip-code.md)
+- [Mechanical contact bounce in metal pushbuttons](topics/metal-pushbutton-contact-bounce.md)
+- [Wear points in a repeatedly operated rocker switch](topics/rocker-switch-wear-points.md)
+- [Fuse holder fit across fuse sizes](topics/fuse-holder-size-compatibility.md)
+- [Contact stability of fuse holders under vibration](topics/fuse-holder-vibration-contact.md)
+- [Actuation force of a slide switch](topics/slide-switch-actuation-force.md)
+- [Fit risks in fuse holders under thermal cycling](topics/fuse-holder-thermal-cycling-fit.md)
+- [What to monitor in a slide-switch endurance test](topics/slide-switch-endurance-monitoring.md)
+- [How rocker actuation changes contact state](topics/rocker-switch-contact-operation.md)
+- [Checking terminal orientation in rocker switch assembly](topics/rocker-terminal-assembly.md)
+- [The sealing interface between a rocker switch and its panel](topics/rocker-panel-sealing-interface.md)
+- [Envelope, height and terminal pitch of PCB pushbuttons](topics/pcb-pushbutton-installation-dimensions.md)
+- [Terminal connection and panel retention for pushbuttons](topics/pushbutton-terminal-versus-panel-mount.md)
+- [Roles of the actuator and contacts in a metal pushbutton](topics/metal-pushbutton-actuator-and-contacts.md)
+- [Bench operating force and installed feel of tactile switches](topics/tactile-switch-force-and-installed-feel.md)
+- [Evaluating soldering heat exposure for tactile switches](topics/tactile-switch-solder-heat-evaluation.md)
+- [Base metal and surface plating of power-inlet terminals](topics/power-inlet-terminal-base-and-plating.md)
+- [Mounting and ratings in fuse-holder selection](topics/fuse-holder-mounting-selection.md)
+
+Copyright and use remain subject to the owners of the material. This release grants no open licence.
