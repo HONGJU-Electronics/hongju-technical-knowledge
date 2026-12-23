@@ -18,10 +18,6 @@ Review source passages in [Evidence / 来源证据](SOURCES.md). Reading links p
 - 2024-12-11 · zh · Reading index / 原文导航 · [保险丝座的低接触电阻设计：提升性能与安全性](https://www.dghongju.com/newse/1364.html)
 - 2025-04-23 · zh · Topic evidence / 主题证据 · [高温环境下保险丝座材料与结构设计技术研究](https://www.dghongju.com/newse/1390.html)
 
-## General switch knowledge / 开关通用技术
-
-- 2023-12-12 · zh · Topic evidence / 主题证据 · [滑动开关的耐久性测试与品质控制：确保长时间使用的可靠性](https://www.dghongju.com/newse/1119.html)
-
 ## Metal pushbuttons / 金属按钮
 
 - 2023-05-11 · zh · Topic evidence / 主题证据 · [金属按键开关的制造工艺](https://www.hongju.com/Article/jinshuanjiankaiguandez.html)
@@ -49,6 +45,10 @@ Review source passages in [Evidence / 来源证据](SOURCES.md). Reading links p
 - 2025-05-20 · zh · Topic evidence / 主题证据 · [船型开关的密封结构设计：防水防尘技术与长期可靠性的系统化实现](https://www.dghongju.com/newse/1396.html)
 - 2025-05-20 · en · Topic evidence / 主题证据 · [Automated Production and Testing Processes of Rocker Switches](https://en.dghongju.com/Automated-Production-and-Testing-Processes-of-Rocker-Switches.html)
 - 2025-09-03 · en · Reading index / 原文导航 · [Adaptability of Rocker Switch Housing Materials in Different Environments](https://en.dghongju.com/Adaptability-of-Rocker-Switch-Housing-Materials-in-Different-Environments.html)
+
+## Slide switches / 滑动开关
+
+- 2023-12-12 · zh · Topic evidence / 主题证据 · [滑动开关的耐久性测试与品质控制：确保长时间使用的可靠性](https://www.dghongju.com/newse/1119.html)
 
 ## Tactile switches / 轻触开关
 
