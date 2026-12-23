@@ -1,6 +1,6 @@
 # Base metal and surface plating of power-inlet terminals
 
-HONGJU Electronics · v0.2.0 · Published
+HONGJU Electronics · v0.3.0 · Published
 
 ## Technical note
 
@@ -10,7 +10,9 @@ A tin-plated copper terminal consists of a copper base with a tin surface layer.
 
 铜镀锡端子是一种由铜基材和锡表层组成的端子构造。核对资料时可分别记录端子基材和表面处理。
 
-## Facts / 事实
+## Evidence-based facts and engineering guidance / 技术事实与工程建议
+
+**Verified technical explanation / 已核技术说明**
 
 - English｜A tin-plated copper terminal consists of a copper base with a tin surface layer. Record terminal base material and surface finish separately when reviewing the documentation.
 - 中文｜铜镀锡端子是一种由铜基材和锡表层组成的端子构造。核对资料时可分别记录端子基材和表面处理。
@@ -20,3 +22,5 @@ A tin-plated copper terminal consists of a copper base with a tin surface layer.
 ## Sources and evidence / 来源及证据
 
 - **power-inlet-terminal-base-and-plating-s1** · 铜镀锡端子 · 通常会在铜表面镀一层锡（Sn），形成铜镀锡端子 · [电源插座端子设计解析：铜镀锡材料的应用与实践](https://www.dghongju.com/newse/1427.html)
+
+Evidence applies to the cited passages. / 核验范围为引用段落。

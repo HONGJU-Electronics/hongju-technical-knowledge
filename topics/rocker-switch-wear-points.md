@@ -1,6 +1,6 @@
 # Wear points in a repeatedly operated rocker switch
 
-HONGJU Electronics · v0.2.0 · Published
+HONGJU Electronics · v0.3.0 · Published
 
 ## Technical note
 
@@ -10,7 +10,9 @@ Mechanical endurance evaluates repeated movement of the actuator and mechanism. 
 
 机械耐久性评估操作机构和执行件的反复动作能力。电气耐久性评估在规定负载和回路条件下反复通断的能力。两者应分开记录，因为机构可能还能动作而触点已经劣化，也可能触点正常但机构已经磨损。负载、次数和判定条件以型号资料及试验方法为准。
 
-## Facts / 事实
+## Evidence-based facts and engineering guidance / 技术事实与工程建议
+
+**Verified technical explanation / 已核技术说明**
 
 - English｜Mechanical endurance evaluates repeated actuation of the mechanism. Electrical endurance evaluates switching under the specified electrical load and circuit. The two checks can fail for different reasons and should be reported separately.
 - 中文｜机械耐久性评估操作机构反复动作的能力。电气耐久性评估在规定电负载和回路条件下反复通断的能力。两者可能因不同原因失效，应分别记录。
@@ -30,5 +32,7 @@ Separate the evaluation into mechanical endurance and electrical endurance. Mech
 ## Sources and evidence / 来源及证据
 
 - **rocker-switch-wear-points-s1** · I. The Importance of Wear Resistance; actuator and electrical contacts are separate inspection points. Mechanical/electrical distinction is an evaluation framework without HONGJU limits. · [The Importance of Wear Resistance and Material Selection in Rocker Switches](https://en.dghongju.com/The-Importance-of-Wear-Resistance-and-Material-Selection-in-Rocker-Switches.html)
+
+Evidence applies to the cited passages. / 核验范围为引用段落。
 
 **Category reference / 同类产品资料** R-2-120-C5N-BB · S04 v0.2.0 · [官方中文页](https://www.hongju.com/Products/R-2-120-C5N-BB.html) · [Official English page](https://en.dghongju.com/R-2-120-C5N-BB.html)

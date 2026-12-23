@@ -1,6 +1,6 @@
 # Contact stability of fuse holders under vibration
 
-HONGJU Electronics · v0.2.0 · Published
+HONGJU Electronics · v0.3.0 · Published
 
 ## Technical note
 
@@ -10,7 +10,9 @@ Vibration can reduce contact pressure or loosen a mounted connection, either of 
 
 振动可能降低接触压力或使安装连接松动，两者都可能使保险丝配合界面的电接触不稳定。评估必须采用实际座体、保险丝、安装结构和振动条件。本条不为关联宏聚型号推导耐振等级、资格认证或应用验证。
 
-## Facts / 事实
+## Evidence-based facts and engineering guidance / 技术事实与工程建议
+
+**Verified technical explanation / 已核技术说明**
 
 - English｜Vibration can change contact pressure or loosen a connection. Either can lead to unstable electrical contact at the fuse interface.
 - 中文｜振动可能改变接触压力或使连接松动，导致保险丝配合界面的电接触不稳定。
@@ -30,5 +32,7 @@ Vibration can alter contact pressure or loosen the holder, which can destabilize
 ## Sources and evidence / 来源及证据
 
 - **fuse-holder-vibration-contact-s1** · 1. Challenges Posed by High-Vibration Environments; 2. Stability of Contact Pressure · [Anti-Loosening and Vibration-Resistant Design of Fuse Holders: Ensuring Stable Electrical Contact in](https://en.dghongju.com/Anti-Loosening-and-Vibration-Resistant-Design-of-Fuse-Holders-Ensuring-Stable-Electrical-Contact-in.html)
+
+Evidence applies to the cited passages. / 核验范围为引用段落。
 
 **Category reference / 同类产品资料** FH1-520-M · S04 v0.2.0 · [官方中文页](https://www.hongju.com/Products/FH1-520-M.html) · [Official English page](https://en.dghongju.com/FH1-520-M.html)

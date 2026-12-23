@@ -1,6 +1,6 @@
 # Contact resistance and local heating in power connections
 
-HONGJU Electronics · v0.2.0 · Published
+HONGJU Electronics · v0.3.0 · Published
 
 ## Technical note
 
@@ -10,7 +10,9 @@ Contact resistance is formed at the interface between mating conductive surfaces
 
 接触电阻形成于配合导电表面之间。带载时，界面电阻升高可能加重局部发热，但结果取决于实际配合件、电流、表面状态和安装条件。原文中的材料及阈值示例不套用到宏聚型号。
 
-## Facts / 事实
+## Evidence-based facts and engineering guidance / 技术事实与工程建议
+
+**Verified technical explanation / 已核技术说明**
 
 - English｜Contact resistance occurs at mating conductive surfaces. Higher resistance at the interface can contribute to local heating under load.
 - 中文｜接触电阻出现在配合的导电表面。带载时，界面电阻升高可能加重局部发热。
@@ -32,5 +34,7 @@ A loaded connection can heat when resistance at the mating interface increases, 
 - **power-inlet-contact-resistance-s1** · 一、什么是接触电阻？／高接触电阻可能带来的问题 · [提升导电性能的关键：电源插座中的低接触电阻设计与材料选择](https://www.hongju.com/Article/tishengdaodianxingne.html)
 - **power-inlet-contact-resistance-s2** · 1. What is Contact Resistance and Why Does It Matter? · [The Critical Role of Low Contact Resistance in Power Socket Design](https://en.dghongju.com/The-Critical-Role-of-Low-Contact-Resistance-in-Power-Socket-Design.html)
 - **power-inlet-contact-resistance-s3** · 高接触电阻可能带来的问题 · [提升导电性能的关键：电源插座中的低接触电阻设计与材料选择](https://www.dghongju.com/newse/1392.html)
+
+Evidence applies to the cited passages. / 核验范围为引用段落。
 
 **Category reference / 同类产品资料** S-03-11-2 · S04 v0.2.0 · [官方中文页](https://www.hongju.com/Products/S-03-11-2.html) · [Official English page](https://en.dghongju.com/S-03-11-2.html)

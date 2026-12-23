@@ -1,6 +1,6 @@
 # How a latching pushbutton changes and retains state
 
-HONGJU Electronics · v0.2.0 · Published
+HONGJU Electronics · v0.3.0 · Published
 
 ## Technical note
 
@@ -10,7 +10,9 @@ The described mechanical latch changes state on one press and releases or change
 
 原文所述机械自锁机构在一次按压后切换并保持状态，再次按压后释放或再次切换。保持位置本身不能确定电路是断开还是导通，型号级结论仍需查看准确触点图。
 
-## Facts / 事实
+## Evidence-based facts and engineering guidance / 技术事实与工程建议
+
+**Verified technical explanation / 已核技术说明**
 
 - English｜In the mechanical latch described, one press changes and holds the state. A subsequent press releases the latch and changes the state again.
 - 中文｜在原文所述机械自锁机构中，一次按压切换并保持状态，再按一次释放机构并再次切换。
@@ -30,3 +32,5 @@ The latch changes and retains a mechanical position between presses. Whether tha
 ## Sources and evidence / 来源及证据
 
 - **latching-pushbutton-states-s1** · 结尾原理段：按柄锁定／按柄弹起 · [自锁按键开关的特点及电路切换原理](https://www.dghongju.com/newse/831.html)
+
+Evidence applies to the cited passages. / 核验范围为引用段落。

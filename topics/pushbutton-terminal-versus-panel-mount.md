@@ -1,6 +1,6 @@
 # Terminal connection and panel retention for pushbuttons
 
-HONGJU Electronics · v0.2.0 · Published
+HONGJU Electronics · v0.3.0 · Published
 
 ## Technical note
 
@@ -10,7 +10,9 @@ For a pin-terminal PCB pushbutton, check pin dimensions against the PCB holes an
 
 对于插针式 PCB 按钮开关，端子针脚尺寸应与板孔和装配要求匹配。端子连接方式用于接入电路，面板固定方式用于将开关机械地固定在面板上。
 
-## Facts / 事实
+## Evidence-based facts and engineering guidance / 技术事实与工程建议
+
+**Verified technical explanation / 已核技术说明**
 
 - English｜For a pin-terminal PCB pushbutton, check pin dimensions against the PCB holes and assembly requirements. The termination connects the circuit, while the panel mount retains the switch mechanically.
 - 中文｜对于插针式 PCB 按钮开关，端子针脚尺寸应与板孔和装配要求匹配。端子连接方式用于接入电路，面板固定方式用于将开关机械地固定在面板上。
@@ -30,3 +32,5 @@ The termination is the interface to the circuit or PCB. The cut-out is a mechani
 ## Sources and evidence / 来源及证据
 
 - **pushbutton-terminal-versus-panel-mount-s1** · 插针式（Pin Terminal） · 针脚长度与PCB孔径需匹配 · [按键开关的接线与安装方式定制：连接方式与装配结构的深度解析](https://www.dghongju.com/newse/1423.html)
+
+Evidence applies to the cited passages. / 核验范围为引用段落。

@@ -1,6 +1,6 @@
 # Tactile switch life testing and environmental testing
 
-HONGJU Electronics · v0.2.0 · Published
+HONGJU Electronics · v0.3.0 · Published
 
 ## Technical note
 
@@ -10,7 +10,9 @@ Cycle testing evaluates whether repeated actuation remains stable under a define
 
 循环试验用于按规定方法核查反复操作后的稳定性。环境试验则单独核查选定温度、湿度、振动或其他规定条件下的表现。文章是通用试验说明，具体型号仍以试验计划和判定条件为准。
 
-## Facts / 事实
+## Evidence-based facts and engineering guidance / 技术事实与工程建议
+
+**Verified technical explanation / 已核技术说明**
 
 - English｜Repeated actuation checks durability under the specified cycle conditions. Separate environmental tests check behavior under selected conditions such as temperature or humidity.
 - 中文｜循环按压用于核查规定循环条件下的耐久性。环境试验用于核查选定温度、湿度等条件下的表现。
@@ -32,5 +34,7 @@ Record cycle and environmental tests separately because they answer different qu
 - **tactile-switch-life-testing-s1** · 循环测试；环境适应性测试 · [轻触开关寿命测试与环境适应性研究](https://www.hongju.com/Article/qingchukaiguanshoumi.html)
 - **tactile-switch-life-testing-s2** · Cycle Testing; Environmental Adaptability Testing · [Lifespan Testing and Environmental Adaptability Study of Tactile Switches](https://en.dghongju.com/Lifespan-Testing-and-Environmental-Adaptability-Study-of-Tactile-Switches.html)
 - **tactile-switch-life-testing-s3** · 循环测试；环境适应性测试 · [轻触开关寿命测试与环境适应性研究](https://www.dghongju.com/newse/1167.html)
+
+Evidence applies to the cited passages. / 核验范围为引用段落。
 
 **Category reference / 同类产品资料** TS12-1G-00 · S04 v0.2.0 · [官方中文页](https://www.hongju.com/Products/TS12-1G-00.html) · [Official English page](https://en.dghongju.com/TS12-1G-00.html)

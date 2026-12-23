@@ -1,6 +1,6 @@
 # Gray code in rotary switch position encoding
 
-HONGJU Electronics · v0.2.0 · Published
+HONGJU Electronics · v0.3.0 · Published
 
 ## Technical note
 
@@ -10,7 +10,9 @@ In a Gray-code sequence, adjacent positions differ by one bit. That property can
 
 格雷码序列的相邻位置只有一位不同。这种特性可以减少切换时同时变化的位数，但仍需核对具体开关的位置编码表及首尾换位。编码形式本身不能确定防抖时间或抗干扰能力。
 
-## Facts / 事实
+## Evidence-based facts and engineering guidance / 技术事实与工程建议
+
+**Verified technical explanation / 已核技术说明**
 
 - English｜Adjacent positions in a Gray code sequence differ by one bit.
 - 中文｜格雷码序列中，相邻状态只有一位不同。
@@ -30,3 +32,5 @@ Adjacent Gray-code positions differ by one bit. Confirm that property in the exa
 ## Sources and evidence / 来源及证据
 
 - **rotary-switch-gray-code-s1** · 编码方式：二进制编码、格雷编码和 BCD 编码 · [旋转拨码开关的技术应用：接触技术、编码方式和防抖动技术](https://www.dghongju.com/newse/1046.html)
+
+Evidence applies to the cited passages. / 核验范围为引用段落。

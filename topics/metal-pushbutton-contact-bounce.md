@@ -1,6 +1,6 @@
 # Mechanical contact bounce in metal pushbuttons
 
-HONGJU Electronics · v0.2.0 · Published
+HONGJU Electronics · v0.3.0 · Published
 
 ## Technical note
 
@@ -10,7 +10,9 @@ A mechanical contact can open and close repeatedly for a short period before set
 
 机械触点在稳定前可能短暂反复接通和断开，因此一次物理按压可能产生多次电平变化。实际波形属于开关与电路的组合特性。本条不为任何宏聚型号设定通用防抖时间。
 
-## Facts / 事实
+## Evidence-based facts and engineering guidance / 技术事实与工程建议
+
+**Verified technical explanation / 已核技术说明**
 
 - English｜A mechanical pushbutton contact may briefly open and close repeatedly before settling, so one press can produce multiple electrical transitions at the input.
 - 中文｜机械按钮触点在稳定前可能短暂地反复接通和断开，使一次按压在输入端表现为多次电平变化。
@@ -30,5 +32,7 @@ One mechanical press can produce multiple electrical transitions because the con
 ## Sources and evidence / 来源及证据
 
 - **metal-pushbutton-contact-bounce-s1** · Mechanical Debounce: The Hidden Challenge Behind Every Click · [Optimization of Debounce Design and Reliability in Metal Pushbutton Switches](https://en.dghongju.com/Optimization-of-Debounce-Design-and-Reliability-in-Metal-Pushbutton-Switches.html)
+
+Evidence applies to the cited passages. / 核验范围为引用段落。
 
 **Category reference / 同类产品资料** PB-01-MM-G · S04 v0.2.0 · [官方中文页](https://www.hongju.com/Products/PB-01-MM-G.html) · [Official English page](https://en.dghongju.com/PB-01-MM-G.html)
