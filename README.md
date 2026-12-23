@@ -1,8 +1,12 @@
 # HONGJU Electronics Technical Knowledge
 
+**[HONGJU Proprietary Materials — All Rights Reserved](RIGHTS.md)**
+
+For product information, selection and technical reference. Prior written permission is required for additional reuse, subject to applicable law and platform terms.
+
 [English](README.md) ｜ [简体中文](README.zh-CN.md)
 
-Version 0.3.0 contains 32 technical topics, 33 facts, 20 Q&A records and 39 evidence records. The articles address general engineering questions. Consult the model drawing and datasheet for HONGJU product specifications.
+Version 0.3.0 contains 32 technical topics, 33 technical entries, 20 Q&A records and 39 evidence records. The articles address general engineering questions. Consult the model drawing and datasheet for HONGJU product specifications.
 
 [Official article index / 官网原文索引](ARTICLE-INDEX.md) · [Evidence / 来源证据](SOURCES.md) · [CSV](SOURCES.csv) · [Hugging Face Dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge) · [S04 product data / 产品规格资料](https://github.com/HONGJU-Electronics/hongju-product-data)
 

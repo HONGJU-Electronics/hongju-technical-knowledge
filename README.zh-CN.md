@@ -1,8 +1,12 @@
 # 宏聚电子技术知识资源中心
 
+**宏聚专有资料｜保留所有权利** · [HONGJU Proprietary Materials — All Rights Reserved](RIGHTS.md)
+
+供产品信息查阅、选型和技术参考。除适用法律或平台协议允许的情形外，其他再利用须事先取得书面授权。
+
 [English](README.md) ｜ [简体中文](README.zh-CN.md)
 
-v0.3.0 收录 32 个技术主题、33 条事实、20 组问答及 39 条来源证据。内容讲解一般工程知识，宏聚具体型号的规格以原厂图纸和资料为准。
+v0.3.0 收录 32 个技术主题、33 条技术条目、20 组问答及 39 条来源证据。内容讲解一般工程知识，宏聚具体型号的规格以原厂图纸和资料为准。
 
 [Official article index / 官网原文索引](ARTICLE-INDEX.md) · [Evidence / 来源证据](SOURCES.md) · [CSV](SOURCES.csv) · [Hugging Face Dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge) · [S04 product data / 产品规格资料](https://github.com/HONGJU-Electronics/hongju-product-data)
 
