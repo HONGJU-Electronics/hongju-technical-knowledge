@@ -72,9 +72,11 @@ v0.3.0 收录 32 个技术主题、33 条技术条目、20 组问答及 39 条�
 
 资料权利归各原权利人，本发布版未授予开放许可。
 
-
 ## S08 视觉技术资源
 
 - [船型开关如何改变触点状态](topics/visual-rocker-contact-state.zh-CN.md)
 - [轻触开关如何接通并复位](topics/visual-tactile-dome-operation.zh-CN.md)
-- [公开制作方法论案例](README.zh-CN.md#宏聚如何利用-3d-可视化讲解电子开关的机械结构与工作原理)
+- [轻触开关的应用：手电筒按键](topics/visual-tactile-switch-applications.zh-CN.md)
+- [船型开关用在哪些场景](topics/visual-rocker-switch-applications.zh-CN.md)
+- [按键开关的结构与工作原理](topics/visual-pushbutton-structure-operation.zh-CN.md)
+- [公开制作方法论案例](VISUAL-METHOD.zh-CN.md)

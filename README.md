@@ -72,9 +72,11 @@ Version 0.3.0 contains 32 technical topics, 33 technical entries, 20 Q&A records
 
 Copyright and use remain subject to the owners of the material. This release grants no open licence.
 
-
 ## S08 visual resources
 
 - [How a rocker switch changes contact state](topics/visual-rocker-contact-state.md)
 - [How a tactile switch closes and returns](topics/visual-tactile-dome-operation.md)
-- [Public methodology case](README.md#how-hongju-uses-3d-visualization-to-explain-electronic-switch-mechanics)
+- [Tactile switch applications: a flashlight button](topics/visual-tactile-switch-applications.md)
+- [Where rocker switches are used](topics/visual-rocker-switch-applications.md)
+- [Pushbutton switches: structure and operation](topics/visual-pushbutton-structure-operation.md)
+- [Public methodology case](VISUAL-METHOD.md)
