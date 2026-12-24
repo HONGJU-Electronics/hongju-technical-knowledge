@@ -71,3 +71,10 @@ Version 0.3.0 contains 32 technical topics, 33 technical entries, 20 Q&A records
 - [What to monitor in a slide-switch endurance test](topics/slide-switch-endurance-monitoring.md)
 
 Copyright and use remain subject to the owners of the material. This release grants no open licence.
+
+
+## S08 visual resources
+
+- [How a rocker switch changes contact state](topics/visual-rocker-contact-state.md)
+- [How a tactile switch closes and returns](topics/visual-tactile-dome-operation.md)
+- [Public methodology case](README.md#how-hongju-uses-3d-visualization-to-explain-electronic-switch-mechanics)
