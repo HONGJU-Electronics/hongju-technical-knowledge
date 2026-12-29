@@ -1,6 +1,6 @@
 # Fuse holder fit across fuse sizes
 
-HONGJU Electronics · v0.3.0 · Published
+HONGJU Electronics · v0.4.0 · Published
 
 ## Technical note
 
@@ -36,3 +36,35 @@ Check two things for each supported fuse size. Confirm that the geometry locates
 Evidence applies to the cited passages. / 核验范围为引用段落。
 
 **Category reference / 同类产品资料** FH1-520-M · S04 v0.2.0 · [官方中文页](https://www.hongju.com/Products/FH1-520-M.html) · [Official English page](https://en.dghongju.com/FH1-520-M.html)
+
+## Controlling fuse insertion depth / 保险丝插入深度限制
+
+**Technical explanation / 技术说明** · fuse-insertion-stop-f1
+
+A stepped locating slot can limit fuse insertion depth.
+
+带定位台阶槽的座体可通过台阶限制插入深度。
+
+**Scope** For designs with a stepped stop.
+
+**适用范围** 限于带定位台阶的结构。
+
+## Engineering Q&A / 工程问答
+
+**Which feature limits insertion depth?**
+
+The stepped locating slot acts as a stop in this design. Confirm compatible sizes on the holder drawing.
+
+**哪个结构用于限制插入深度？**
+
+在这种防错插设计中，定位台阶槽限制插入深度。实际适配尺寸仍需核对座体图纸。
+
+**fuse-insertion-stop-q1** · fuse-insertion-stop-s1
+
+## Sources and evidence / 来源及证据
+
+- **fuse-insertion-stop-s1** · 内置定位台阶槽，限制保险丝插入深度 · [多规格兼容型保险丝座的结构通配设计](https://www.dghongju.com/newse/1403.html)
+
+[English category](../fuse-holders.md) · [中文分类](../fuse-holders.zh-CN.md) · [Article index](../ARTICLE-INDEX.md) · [官网原文](../ARTICLE-INDEX.zh-CN.md)
+
+[HONGJU Proprietary Materials — All Rights Reserved](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/RIGHTS.md)

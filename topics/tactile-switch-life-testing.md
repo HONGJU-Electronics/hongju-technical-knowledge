@@ -1,6 +1,6 @@
 # Tactile switch life testing and environmental testing
 
-HONGJU Electronics · v0.3.0 · Published
+HONGJU Electronics · v0.4.0 · Published
 
 ## Technical note
 
@@ -38,3 +38,35 @@ Record cycle and environmental tests separately because they answer different qu
 Evidence applies to the cited passages. / 核验范围为引用段落。
 
 **Category reference / 同类产品资料** TS12-1G-00 · S04 v0.2.0 · [官方中文页](https://www.hongju.com/Products/TS12-1G-00.html) · [Official English page](https://en.dghongju.com/TS12-1G-00.html)
+
+## Tactile switch test conditions / 轻触开关测试条件
+
+**Engineering guidance / 工程建议** · tactile-test-conditions-f1
+
+Life testing uses actuation equipment. Humidity resistance testing requires a controlled environment.
+
+寿命试验需要操作设备，耐湿试验需要特定环境。
+
+**Scope** Distinguishes test objectives only.
+
+**适用范围** 只区分试验目的。
+
+## Engineering Q&A / 工程问答
+
+**Can life testing replace a humidity check?**
+
+The tests address different conditions. Record repeated operations for life testing and set a separate humidity environment for moisture resistance.
+
+**寿命测试能代替耐湿检查吗？**
+
+两项测试关注不同条件。寿命试验记录重复操作，耐湿检查需另设湿度环境。
+
+**tactile-test-conditions-q1** · tactile-test-conditions-s1
+
+## Sources and evidence / 来源及证据
+
+- **tactile-test-conditions-s1** · 使用寿命需要用机器来测试 · 耐湿情况需要特定的环境下测试 · [轻触开关功能测试详解](https://www.dghongju.com/newse/889.html)
+
+[English category](../tactile-switches.md) · [中文分类](../tactile-switches.zh-CN.md) · [Article index](../ARTICLE-INDEX.md) · [官网原文](../ARTICLE-INDEX.zh-CN.md)
+
+[HONGJU Proprietary Materials — All Rights Reserved](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/RIGHTS.md)

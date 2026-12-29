@@ -1,6 +1,6 @@
 # Contact resistance and local heating in power connections
 
-HONGJU Electronics · v0.3.0 · Published
+HONGJU Electronics · v0.4.0 · Published
 
 ## Technical note
 
@@ -37,4 +37,10 @@ A loaded connection can heat when resistance at the mating interface increases, 
 
 Evidence applies to the cited passages. / 核验范围为引用段落。
 
-**Category reference / 同类产品资料** S-03-11-2 · S04 v0.2.0 · [官方中文页](https://www.hongju.com/Products/S-03-11-2.html) · [Official English page](https://en.dghongju.com/S-03-11-2.html)
+Socket and general connection articles provide engineering context. Consult the exact AC inlet drawing and datasheet for construction and ratings.
+
+电源插座和通用连接知识仅供工程参考。AC 电源输入座的结构与性能以对应型号的原厂图纸及规格书为准。
+
+[English category](../ac-power-inlets.md) · [中文分类](../ac-power-inlets.zh-CN.md) · [Article index](../ARTICLE-INDEX.md) · [官网原文](../ARTICLE-INDEX.zh-CN.md)
+
+[HONGJU Proprietary Materials — All Rights Reserved](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/RIGHTS.md)

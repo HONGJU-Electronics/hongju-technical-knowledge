@@ -1,6 +1,6 @@
 # Temperature cycling for metal pushbuttons
 
-HONGJU Electronics · v0.3.0 · Published
+HONGJU Electronics · v0.4.0 · Published
 
 ## Technical note
 
@@ -24,3 +24,23 @@ A temperature-cycling test alternates high and low temperature conditions to ass
 - **metal-pushbutton-temperature-cycling-s1** · Temperature cycling testing · subjecting the switch to alternating high and low temperatures · Temperature cycling testing is an essential means · [The Road to Reliability of Metal Pushbutton Switches: Testing and Quality Assurance](https://en.dghongju.com/The-Road-to-Reliability-of-Metal-Pushbutton-Switches-Testing-and-Quality-Assurance.html)
 
 Evidence applies to the cited passages. / 核验范围为引用段落。
+
+## Engineering Q&A / 工程问答
+
+**How should a metal pushbutton temperature cycle test be recorded?**
+
+Record temperature range, transitions, dwell, cycle count, mounting and functional criteria from the model validation plan.
+
+**怎样记录金属按钮温度循环试验？**
+
+按型号验证计划记录温区、转换方式、停留时间、循环数、安装状态和功能判定要求。
+
+**Scope** Set the temperature range, transition method, dwell, cycle count, mounting and acceptance criteria in the model validation plan.
+
+**适用范围** 温区、转换方式、停留时间、循环数、安装状态和判定要求应来自具体型号验证计划。
+
+**metal-pushbutton-temperature-cycling-s10-q1** · metal-pushbutton-temperature-cycling-s1
+
+[English category](../metal-pushbutton-switches.md) · [中文分类](../metal-pushbutton-switches.zh-CN.md) · [Article index](../ARTICLE-INDEX.md) · [官网原文](../ARTICLE-INDEX.zh-CN.md)
+
+[HONGJU Proprietary Materials — All Rights Reserved](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/RIGHTS.md)

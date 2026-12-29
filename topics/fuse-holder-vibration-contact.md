@@ -1,6 +1,6 @@
 # Contact stability of fuse holders under vibration
 
-HONGJU Electronics · v0.3.0 · Published
+HONGJU Electronics · v0.4.0 · Published
 
 ## Technical note
 
@@ -36,3 +36,35 @@ Vibration can alter contact pressure or loosen the holder, which can destabilize
 Evidence applies to the cited passages. / 核验范围为引用段落。
 
 **Category reference / 同类产品资料** FH1-520-M · S04 v0.2.0 · [官方中文页](https://www.hongju.com/Products/FH1-520-M.html) · [Official English page](https://en.dghongju.com/FH1-520-M.html)
+
+## Barbed fuse clips / 倒钩式保险丝夹片
+
+**Technical explanation / 技术说明** · fuse-barbed-clip-f1
+
+A barbed spring clip retains the inserted blade and maintains contact pressure.
+
+倒钩式弹片在插脚插入后卡持插脚，并保持压紧力。
+
+**Scope** Applies to the described clip mechanism.
+
+**适用范围** 仅限所述夹片机构。
+
+## Engineering Q&A / 工程问答
+
+**What are the two functions of a barbed clip?**
+
+In this blade design, the barb retains the blade and the spring applies pressure. Verify vibration performance separately.
+
+**倒钩弹片的两项作用是什么？**
+
+在这种插脚式设计中，倒钩卡住插脚，弹片持续施加压力。抗振表现需另行验证。
+
+**fuse-barbed-clip-q1** · fuse-barbed-clip-s1
+
+## Sources and evidence / 来源及证据
+
+- **fuse-barbed-clip-s1** · 倒钩自动卡住插脚 · 保持持续的压紧力 · [车规级保险丝座的耐振动与可靠接触结构设计：标准规范与工程实现](https://www.dghongju.com/newse/1404.html)
+
+[English category](../fuse-holders.md) · [中文分类](../fuse-holders.zh-CN.md) · [Article index](../ARTICLE-INDEX.md) · [官网原文](../ARTICLE-INDEX.zh-CN.md)
+
+[HONGJU Proprietary Materials — All Rights Reserved](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/RIGHTS.md)

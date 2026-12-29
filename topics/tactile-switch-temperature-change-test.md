@@ -1,6 +1,6 @@
 # Tactile-switch endurance at set temperatures and rapid temperature changes
 
-HONGJU Electronics · v0.3.0 · Published
+HONGJU Electronics · v0.4.0 · Published
 
 ## Technical note
 
@@ -24,3 +24,23 @@ Repeated operation at a set temperature assesses tactile-switch endurance at tha
 - **tactile-switch-temperature-change-test-s1** · 温度范围测试 · 在不同温度条件下进行耐久性测试 · 快速温度变化测试 · 模拟温度迅速变化的情况 · [轻触开关的耐久性测试与温度范围测试](https://www.dghongju.com/newse/1082.html)
 
 Evidence applies to the cited passages. / 核验范围为引用段落。
+
+## Engineering Q&A / 工程问答
+
+**What do constant-temperature operation and rapid temperature change assess?**
+
+The first assesses endurance at a set temperature. The second checks function during or after a rapid change. Record temperature, dwell, transition method and check timing separately.
+
+**恒温操作和快速温变各看什么？**
+
+前者观察设定温度下的耐久表现，后者检查温变中或之后的功能。分别记录温度、保持时间、变化方式和检查时点。
+
+**Scope** For each test, record temperatures, dwell, transition method and timing of functional checks. Results apply to the samples and conditions tested.
+
+**适用范围** 按具体试验分别记录温度、保持时间、温变方式及功能检查时点，结果对应所用样品和条件。
+
+**tactile-switch-temperature-change-test-s10-q1** · tactile-switch-temperature-change-test-s1
+
+[English category](../tactile-switches.md) · [中文分类](../tactile-switches.zh-CN.md) · [Article index](../ARTICLE-INDEX.md) · [官网原文](../ARTICLE-INDEX.zh-CN.md)
+
+[HONGJU Proprietary Materials — All Rights Reserved](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/RIGHTS.md)
