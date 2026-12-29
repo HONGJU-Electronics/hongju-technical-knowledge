@@ -40,11 +40,167 @@
 
 [参数表](https://github.com/HONGJU-Electronics/hongju-product-data/blob/main/parameters.csv) · [图片索引](https://github.com/HONGJU-Electronics/hongju-product-data/tree/main/images) · [型号数据](https://huggingface.co/datasets/HONGJUElectronics/hongju-product-data/viewer/products/train) · [图片数据集](https://huggingface.co/datasets/HONGJUElectronics/hongju-product-data/viewer/image_index/train)
 
-## 技术文章
+## 电源连接相关技术文章
+
+电源插座和通用连接知识仅供工程参考。AC 电源输入座的结构与性能以对应型号的原厂图纸及规格书为准。
 
 - [电源连接的接触电阻与局部温升](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-contact-resistance.md) · [中文原文](https://www.hongju.com/Article/tishengdaodianxingne.html)
-- [电源输入连接端子的基材与表面镀层](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-terminal-base-and-plating.md) · [中文原文](https://www.dghongju.com/newse/1427.html)
+- [电源连接端子的基材与表面镀层](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-terminal-base-and-plating.md) · [中文原文](https://www.dghongju.com/newse/1427.html)
 - [电源连接器插拔耐久与接触电阻复测](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-mating-endurance-evidence.md) · [英文原文](https://en.dghongju.com/Reliability-Design-and-Lifetime-Prediction-of-Industrial-Power-Sockets.html)
+
+## 官网技术文章目录
+
+[全部原文](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/ARTICLE-INDEX.zh-CN.md) · [数据集](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge/viewer/article_index/train)
+
+电源插座和通用连接知识仅供工程参考。AC 电源输入座的结构与性能以对应型号的原厂图纸及规格书为准。
+
+**电源插座 · 关联工程知识**
+
+### 结构与原理
+
+**防触电保护技术在电源插座中的应用：企业与家庭场景安全提升策略**
+
+介绍插座保护门遮挡插孔的机械防护思路。
+
+**插孔 · 保护门 · 异物**
+
+[中文原文](https://www.dghongju.com/newse/1330.html) · 2024-09-26 · 引用段落 · [插座保护门的机械作用](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/socket-shutter-mechanism.md)
+
+[English source](https://en.dghongju.com/Child-Safe-Power-Socket-Design-Enhancing-Home-Safety-with-Protective-Features.html) · 2024-09-26 · 相关阅读 · [插座保护门的机械作用](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/socket-shutter-mechanism.md)
+
+**AC电源插座的原理和结构**
+
+沿插头针脚与插座接点梳理连接界面。
+
+**插头 · 针脚 · 金属接点**
+
+[中文原文](https://www.hongju.com/Article/ACdianyuanchazzdeyua.html) · 2023-04-18 · 引用段落 · [插头与插座的导电界面](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/socket-pin-interface.md)
+
+### 可靠性与寿命
+
+**电源插座的安全与防护功能创新：提升安全性的新技术应用**
+
+从持续负载和散热条件两方面分析插座过热风险。
+
+**过热 · 负载 · 散热**
+
+[中文原文](https://www.dghongju.com/newse/976.html) · 2023-07-25 · 引用段落 · [插座持续负载与散热](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/socket-thermal-risk.md)
+
+### 选型与应用
+
+**解析AC电源插座的技术规格和性能**
+
+梳理插座的电压、电流、工作温度、接口类型和接地方式。
+
+**额定电流 · 温度 · 接地**
+
+[中文原文](https://www.dghongju.com/newse/1225.html) · 2024-04-01 · 引用段落 · [交流插座选型的核对项目](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/socket-selection-variables.md)
+
+### 安装与使用
+
+**AC电源插座的接线方式和电气参数：设计与性能分析**
+
+区分插座导线端接和电气参数，比较螺纹与压接方式。
+
+**端接 · 螺纹 · 压接**
+
+[中文原文](https://www.hongju.com/Article/ACdianyuanchazzdejie.html) · 2023-05-24 · 引用段落 · [插座端接与额定值](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/socket-wire-termination.md)
+
+**Structural Innovation and Easy Installation Technologies in Power Socket Design**
+
+从安装支架与端子结构讨论插座装配。
+
+**支架 · 端子 · 装配**
+
+[English source](https://en.dghongju.com/Structural-Innovation-and-Easy-Installation-Technologies-in-Power-Socket-Design.html) · 2025-06-12 · 相关阅读 · [插座端接与额定值](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/socket-wire-termination.md)
+
+**通用电源连接 · 关联工程知识**
+
+### 材料与工艺
+
+**电源插座端子设计解析：铜镀锡材料的应用与实践**
+
+按铜基材和锡表层两部分理解电源插座端子。
+
+**铜基材 · 镀锡 · 端子**
+
+[English source](https://en.dghongju.com/Design-and-Application-of-Power-Socket-Terminals-Copper-Tin-Plated-Material.html) · 2025-11-19 · 相关阅读 · [电源连接端子的基材与表面镀层](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-terminal-base-and-plating.md)
+
+[中文原文](https://www.dghongju.com/newse/1427.html) · 2025-11-19 · 引用段落 · [电源连接端子的基材与表面镀层](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-terminal-base-and-plating.md)
+
+### 选型与应用
+
+**AC电源插座性能指标详解**
+
+整理交流插座铭牌上的型号、额定电压、电流和防护信息，供核对产品资料时参考。
+
+**铭牌 · 额定值 · 型号识别**
+
+[中文原文](https://www.hongju.com/Article/ACdianyuanchazzxingn.html) · 2022-12-06 · 相关阅读 · [电源连接器插拔耐久与接触电阻复测](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-mating-endurance-evidence.md)
+
+**如何选择适合商业项目的电源插座：需求分析、技术解读与选购指南**
+
+对比商业场所的插拔频率和负载需求，实例数值仅供阅读。
+
+**插拔频率 · 负载 · 商业场所**
+
+[中文原文](https://www.dghongju.com/newse/1377.html) · 2025-02-24 · 相关阅读 · [电源连接器插拔耐久与接触电阻复测](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-mating-endurance-evidence.md)
+
+**电源插座的产品设计与功能：创新保障与便捷体验**
+
+讨论插孔数量、布局及不同插头规格对插座选型的影响。
+
+**插孔布局 · 插头 · 接口**
+
+[中文原文](https://www.dghongju.com/newse/910.html) · 2023-06-07 · 相关阅读 · [电源连接器插拔耐久与接触电阻复测](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-mating-endurance-evidence.md)
+
+**Reliability Design and Lifetime Prediction of Industrial Power Sockets**
+
+从插拔耐久试验和接触电阻复测两方面讨论连接器可靠性。
+
+**插拔耐久 · 插拔力 · 接触电阻**
+
+[English source](https://en.dghongju.com/Reliability-Design-and-Lifetime-Prediction-of-Industrial-Power-Sockets.html) · 2024-11-07 · 引用段落 · [电源连接器插拔耐久与接触电阻复测](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-mating-endurance-evidence.md)
+
+### 检测与品质
+
+**电源插座的安全性评估和测试方法及故障诊断和维护方法**
+
+按电源插座的试验目的区分绝缘电阻、机械强度及动态负荷检查。
+
+**绝缘电阻 · 机械强度 · 试验计划**
+
+[中文原文](https://www.hongju.com/Article/dianyuanchazzdeanqua.html) · 2023-03-14 · 引用段落 · [电源连接件的绝缘与机械强度检查](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-connection-test-objectives.md)
+
+### 电气性能
+
+**Improving Efficiency and Safety – Optimized Conductive Design for Industrial Power Sockets**
+
+介绍工业插座的多点接触布局，讨论接触点分布与局部发热的关系。
+
+**多点接触 · 弹片 · 局部发热**
+
+[English source](https://en.dghongju.com/Improving-Efficiency-and-Safety-Optimized-Conductive-Design-for-Industrial-Power-Sockets.html) · 2025-06-12 · 相关阅读 · [电源连接的接触电阻与局部温升](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-contact-resistance.md)
+
+### 故障分析
+
+**电源插座接触不良的应对方法和注意事项**
+
+从插头污染、接触片氧化与线缆连接松动三个位置梳理接触不良的排查线索。
+
+**插头 · 接触片 · 连接松动**
+
+[中文原文](https://www.hongju.com/Article/dianyuanchazzjiechub.html) · 2023-04-26 · 相关阅读 · [电源连接的接触电阻与局部温升](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-contact-resistance.md)
+
+### 可靠性与寿命
+
+**AC电源插座的性能和特性的介绍**
+
+讨论插拔过程中接触面的磨损与接触电阻。
+
+**插拔 · 磨损 · 接触面**
+
+[中文原文](https://www.hongju.com/Article/ACdianyuanchazzdexin.html) · 2023-04-03 · 相关阅读 · [电源连接器插拔耐久与接触电阻复测](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/power-inlet-mating-endurance-evidence.md)
 
 ## 其他产品类别
 

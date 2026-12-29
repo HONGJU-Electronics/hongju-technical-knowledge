@@ -92,6 +92,188 @@ Tilt the rocker and the spring moves the contact. When the contacts meet, the ci
 
 [How we animate switch mechanisms](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/VISUAL-METHOD.md)
 
+## Official technical articles
+
+[All articles](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/ARTICLE-INDEX.md) · [Dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge/viewer/article_index/train)
+
+### Mechanisms
+
+**Rocker Switch Interlocking and Anti-misalignment Design: Key to Enhancing Product Safety and Reliabi**
+
+Compares physical stops, electrical interlocks and software logic by where they constrain rocker operation.
+
+**interlock · mechanical stop · sensor**
+
+[English source](https://en.dghongju.com/Rocker-Switch-Interlocking-and-Anti-misalignment-Design-Key-to-Enhancing-Product-Safety-and-Reliabi.html) · 2024-04-18 · Cited passage · [Mechanical and electrical interlocks for rocker switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-interlock-paths.md)
+
+**The Mystery of Springs: Unveiling the Mechanical Spring Principle in Rocker Switches**
+
+Compares coil and leaf springs and discusses how spring geometry affects rocker resistance and feel.
+
+**spring · actuation force · tactile feedback**
+
+[English source](https://en.dghongju.com/The-Mystery-of-Springs-Unveiling-the-Mechanical-Spring-Principle-in-Rocker-Switches.html) · 2024-01-15 · Related reading · [How rocker actuation changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [How a rocker switch changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.md) · [Where rocker switches are used](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.md)
+
+[中文原文](https://www.dghongju.com/newse/1163.html) · 2024-01-15 · Related reading · [How rocker actuation changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [How a rocker switch changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.md) · [Where rocker switches are used](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.md)
+
+**翘板（船型）开关的适用场景和工作原理**
+
+Follow rocker motion through contact opening and closing.
+
+**rocker · contacts · switching**
+
+[中文原文](https://www.hongju.com/Article/qiaobanchuanxingkaiguan.html) · 2023-03-28 · Cited passage · [How rocker actuation changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [How a rocker switch changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.md) · [Where rocker switches are used](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.md)
+
+**船型开关的密封结构设计：防水防尘技术与长期可靠性的系统化实现**
+
+Examine the external seal between a switch and its mounting panel.
+
+**seal · panel · interface**
+
+[中文原文](https://www.dghongju.com/newse/1396.html) · 2025-05-20 · Cited passage · [The sealing interface between a rocker switch and its panel](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-panel-sealing-interface.md)
+
+### Materials and manufacturing
+
+**Technical Analysis of Rocker Switch Housing Design**
+
+Examines how a housing carries actuation loads and how ribs, wall thickness and mounting choices enter the design.
+
+**housing · ribs · wall thickness**
+
+[English source](https://en.dghongju.com/Technical-Analysis-of-Rocker-Switch-Housing-Design.html) · 2025-12-02 · Cited passage · [How a rocker housing carries actuation loads](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-housing-load-path.md)
+
+**高性能塑料在船型开关中的应用：提升极端温度下机械强度与可靠性**
+
+The article uses PBT and PPS to illustrate separate checks for heat distortion and impact at low temperatures.
+
+**plastics · heat distortion · cold impact**
+
+[中文原文](https://www.dghongju.com/newse/1325.html) · 2024-09-19 · Related reading · [How a rocker housing carries actuation loads](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-housing-load-path.md)
+
+**Rocker Switch Contact Material Comparison: Silver, Gold, Nickel Plating — Pros, Cons, and Applicatio**
+
+Compare contact materials and surface finishes, including silver, gold and nickel.
+
+**contacts · plating · base material**
+
+[English source](https://en.dghongju.com/Rocker-Switch-Contact-Material-Comparison-Silver-Gold-Nickel-Plating-Pros-Cons-and-Applicatio.html) · 2025-07-10 · Related reading · [Four-wire measurement of rocker-switch contact resistance](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-contact-resistance-four-wire.md)
+
+**Corrosion-Resistant Material Selection and Design of Rocker Switches**
+
+Review corrosion-resistant material choices for different environments.
+
+**corrosion · materials · environment**
+
+[English source](https://en.dghongju.com/Corrosion-Resistant-Material-Selection-and-Design-of-Rocker-Switches.html) · 2023-12-01 · Related reading · [How a rocker housing carries actuation loads](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-housing-load-path.md)
+
+**Adaptability of Rocker Switch Housing Materials in Different Environments**
+
+Compare housing material considerations for hot and cold environments.
+
+**housing · heat resistance · low temperature**
+
+[English source](https://en.dghongju.com/Adaptability-of-Rocker-Switch-Housing-Materials-in-Different-Environments.html) · 2025-09-03 · Related reading · [How a rocker housing carries actuation loads](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-housing-load-path.md)
+
+### Reliability and service life
+
+**Rocker Switch Housing Materials: Nylon, PC, PPO — Low Temperature Brittleness and Application Compar**
+
+Uses clips, covers and rocker levers to illustrate how cold brittleness can affect impact resistance.
+
+**cold brittleness · clip · impact**
+
+[English source](https://en.dghongju.com/Rocker-Switch-Housing-Materials-Nylon-PC-PPO-Low-Temperature-Brittleness-and-Application-Compar.html) · 2025-07-10 · Related reading · [Wear points in a repeatedly operated rocker switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-wear-points.md)
+
+**Precise Prediction: Rocker Switch Life Assessment and Testing Methods**
+
+Explore temperature and load as accelerated ageing variables.
+
+**accelerated ageing · temperature · load**
+
+[中文原文](https://www.dghongju.com/newse/1258.html) · 2024-05-08 · Related reading · [Wear points in a repeatedly operated rocker switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-wear-points.md)
+
+[English source](https://en.dghongju.com/Precise-Prediction-Rocker-Switch-Life-Assessment-and-Testing-Methods.html) · 2024-05-08 · Related reading · [Wear points in a repeatedly operated rocker switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-wear-points.md)
+
+### Selection and applications
+
+**船型开关的用户体验：触感反馈、操作性能与LED指示灯设计**
+
+Discusses brightness, colour and power consumption when a status indicator must be readable in different lighting.
+
+**indicator · ambient light · visibility**
+
+[中文原文](https://www.dghongju.com/newse/1198.html) · 2024-03-12 · Related reading · [How rocker actuation changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [How a rocker switch changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.md) · [Where rocker switches are used](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.md)
+
+**Design of Illuminated Rocker Switches — Neon vs LED Indicators**
+
+Compare neon and LED indicators in terms of power consumption, service life and brightness.
+
+**indicator · neon · LED**
+
+[中文原文](https://www.dghongju.com/newse/1422.html) · 2025-09-03 · Cited passage · [Selecting rocker switch indicators](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-indicator-selection.md)
+
+[English source](https://en.dghongju.com/Design-of-Illuminated-Rocker-Switches-Neon-vs-LED-Indicators.html) · 2025-09-03 · Related reading · [Selecting rocker switch indicators](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-indicator-selection.md)
+
+**船型开关小型化趋势：微型设计在便携设备中的应用与挑战**
+
+Check whether adjacent components obstruct rocker travel when reducing the switch footprint.
+
+**miniaturization · layout · clearance**
+
+[中文原文](https://www.dghongju.com/newse/1324.html) · 2024-09-19 · Cited passage · [Operating clearance for miniature rockers](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-layout-clearance.md)
+
+### Fault analysis
+
+**船型开关故障分析与预防、维护与保养：确保电子控制系统稳定运行**
+
+Separate electrical and mechanical checks when a rocker fails to switch reliably.
+
+**switching fault · spring · rocker**
+
+[中文原文](https://www.dghongju.com/newse/1004.html) · 2023-08-23 · Cited passage · [Diagnosing rocker switching faults](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-fault-paths.md)
+
+**保护无微不至：深度解析翘板开关的机械结构与防尘防水设计**
+
+Investigate mechanical play when rocker movement is unstable.
+
+**mechanical play · positioning · stability**
+
+[中文原文](https://www.dghongju.com/newse/1077.html) · 2023-10-31 · Cited passage · [Checking mechanical play in a rocker actuator](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-actuator-mechanical-play.md)
+
+### Electrical performance
+
+**High-Load and Low Contact Resistance Design of Rocker Switches for Heavy Duty Applications**
+
+Review contact interface design for high-load switching.
+
+**contact resistance · high load · current**
+
+[中文原文](https://www.dghongju.com/newse/1370.html) · 2024-12-24 · Cited passage · [Rocker contact heating under load](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-load-heating.md)
+
+[English source](https://en.dghongju.com/High-Load-and-Low-Contact-Resistance-Design-of-Rocker-Switches-for-Heavy-Duty-Applications.html) · 2024-12-24 · Related reading · [Rocker contact heating under load](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-load-heating.md)
+
+### Installation and use
+
+**船型开关的接线方法和注意事项**
+
+Isolate power before wiring. The examples distinguish single and double poles. Consult the actual terminal diagram.
+
+**wiring · isolation · poles**
+
+[中文原文](https://www.hongju.com/Article/chuanxingkaiguandeji.html) · 2023-04-04 · Related reading · [How rocker actuation changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [How a rocker switch changes contact state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.md) · [Where rocker switches are used](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.md)
+
+### Testing and quality control
+
+**Automated Production and Testing Processes of Rocker Switches**
+
+Review four-wire contact resistance measurement in automated testing.
+
+**four-wire method · contact resistance · leads**
+
+[中文原文](https://www.dghongju.com/newse/1395.html) · 2025-05-20 · Cited passage · [Checking terminal orientation in rocker switch assembly](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-terminal-assembly.md)
+
+[English source](https://en.dghongju.com/Automated-Production-and-Testing-Processes-of-Rocker-Switches.html) · 2025-05-20 · Cited passage · [Four-wire measurement of rocker-switch contact resistance](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-contact-resistance-four-wire.md)
+
 ## Other product families
 
 [Pushbutton switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/pushbutton-switches.md) · [Metal pushbutton switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/metal-pushbutton-switches.md) · [Tactile switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/tactile-switches.md) · [AC power inlet](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/ac-power-inlets.md) · [Fuse holder](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/fuse-holders.md)

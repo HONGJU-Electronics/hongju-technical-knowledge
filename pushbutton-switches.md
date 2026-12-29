@@ -66,6 +66,224 @@ The animation illustrates how pressing the actuator moves the internal mechanism
 
 [How we animate switch mechanisms](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/VISUAL-METHOD.md)
 
+## Official technical articles
+
+[All articles](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/ARTICLE-INDEX.md) · [Dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge/viewer/article_index/train)
+
+### Materials and manufacturing
+
+**Pushbutton Switch Anti-Reflow Design: How to Prevent Performance Degradation from High Temperature**
+
+Traces heat from solder terminals to springs and contacts, then reviews barriers, separate chambers and independent support.
+
+**reflow · terminal support · thermal isolation**
+
+[English source](https://en.dghongju.com/Pushbutton-Switch-Anti-Reflow-Design-How-to-Prevent-Performance-Degradation-from-High-Temperature.html) · 2025-12-02 · Related reading · [Measuring pushbutton actuation force and trip position](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-actuation-force-and-trip-point.md) · [Pushbutton switches: structure and operation](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-pushbutton-structure-operation.md)
+
+[中文原文](https://www.dghongju.com/newse/1428.html) · 2025-12-02 · Related reading · [Measuring pushbutton actuation force and trip position](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-actuation-force-and-trip-point.md) · [Pushbutton switches: structure and operation](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-pushbutton-structure-operation.md)
+
+**无缝与防水按键开关设计：满足严苛环境下的高性能要求**
+
+Explore molding and gap control at the button and housing interface.
+
+**mold · joint · sealing**
+
+[中文原文](https://www.dghongju.com/newse/1328.html) · 2024-09-24 · Related reading · [Thermal cycling and button seal failure](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-thermal-seal-failure.md)
+
+**按键开关组成及工作原理**
+
+Follow a molded plastic actuator through component preparation for assembly.
+
+**actuator · injection molding · parts**
+
+[中文原文](https://www.dghongju.com/newse/851.html) · 2023-04-23 · Related reading · [Injection molding and assembly steps](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-molding-assembly.md)
+
+**按键开关的材料和制造工艺：应用和性能特点的讨论**
+
+Explore how integrated molding can reduce button and housing assembly steps.
+
+**injection molding · integrated part · assembly**
+
+[中文原文](https://www.dghongju.com/newse/922.html) · 2023-06-15 · Cited passage · [Injection molding and assembly steps](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-molding-assembly.md)
+
+**按键开关的材料和机械寿命的关系与介绍**
+
+Review housing, contact and insulating materials separately.
+
+**housing · contact · insulation**
+
+[中文原文](https://www.hongju.com/Article/anjiankaiguandecaili.html) · 2023-05-15 · Related reading · [Injection molding and assembly steps](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-molding-assembly.md)
+
+**Material Selection and Characteristics of Pushbutton Switches in Surface Mount Technology**
+
+Review solder, board and package choices for surface mounting.
+
+**solder · PCB · package**
+
+[English source](https://en.dghongju.com/Material-Selection-and-Characteristics-of-Pushbutton-Switches-in-Surface-Mount-Technology.html) · 2024-05-09 · Related reading · [Envelope, height and terminal pitch of PCB pushbuttons](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pcb-pushbutton-installation-dimensions.md)
+
+### Testing and quality control
+
+**High-Precision Feedback Design and Optimization of Pushbutton Switches: Force-Displacement Curve Ana**
+
+Uses force–displacement curves to compare press and release behaviour and identify variation between batches.
+
+**force–displacement · return force · batch consistency**
+
+[English source](https://en.dghongju.com/High-Precision-Feedback-Design-and-Optimization-of-Pushbutton-Switches-Force-Displacement-Curve-Ana.html) · 2024-10-30 · Cited passage · [Comparing pushbutton feel with force–displacement curves](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-force-curve-comparison.md)
+
+**测试按键开关的质量需通过哪六大试验项目？**
+
+Identify solderability checks in a terminal dip test. Consult the applicable test specification for conditions.
+
+**solderability · terminal · solder bath**
+
+[中文原文](https://www.dghongju.com/newse/752.html) · 2022-12-14 · Related reading · [Terminal connection and panel retention for pushbuttons](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-terminal-versus-panel-mount.md)
+
+**Lifetime Prediction and Reliability Testing Methods for Pushbutton Switches**
+
+Explore mechanical cycling alongside damp heat and vibration.
+
+**combined stress · vibration · cycling**
+
+[English source](https://en.dghongju.com/Lifetime-Prediction-and-Reliability-Testing-Methods-for-Pushbutton-Switches.html) · 2025-07-15 · Cited passage · [Combined stresses in pushbutton testing](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-combined-stress.md)
+
+**按键开关压力和耐久测试：确保在恶劣环境下的可靠性**
+
+Monitor actuation force and trip position during endurance testing.
+
+**actuation force · trip point · endurance**
+
+[中文原文](https://www.dghongju.com/newse/989.html) · 2023-08-03 · Cited passage · [Measuring pushbutton actuation force and trip position](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-actuation-force-and-trip-point.md) · [Pushbutton switches: structure and operation](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-pushbutton-structure-operation.md)
+
+### Reliability and service life
+
+**Wide Temperature Range Design Strategies for Pushbutton Switches: Materials and Structural Optimizat**
+
+Explores relative movement with temperature changes and the roles of floating structures and housing relief grooves.
+
+**thermal expansion · relief groove · floating contact**
+
+[English source](https://en.dghongju.com/Wide-Temperature-Range-Design-Strategies-for-Pushbutton-Switches-Materials-and-Structural-Optimizat.html) · 2025-05-27 · Cited passage · [Allowing for differential expansion in pushbuttons](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-expansion-allowance.md)
+
+**按键开关在工业自动化领域的设计与应用**
+
+Review structural strength and vibration risk in industrial applications.
+
+**industrial environment · structure · vibration**
+
+[中文原文](https://www.dghongju.com/newse/1310.html) · 2024-08-22 · Related reading · [Allowing for differential expansion in pushbuttons](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-expansion-allowance.md)
+
+**Principles and Engineering Applications of Silent Design for Pushbutton Switches**
+
+Review equipment-level noise control around pushbutton actuation.
+
+**noise control · structure · actuation**
+
+[English source](https://en.dghongju.com/Principles-and-Engineering-Applications-of-Silent-Design-for-Pushbutton-Switches.html) · 2025-07-15 · Related reading · [Pushbutton impact noise and structure-borne transmission](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-structure-borne-noise.md)
+
+[中文原文](https://www.dghongju.com/newse/1410.html) · 2025-07-15 · Cited passage · [Pushbutton impact noise and structure-borne transmission](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-structure-borne-noise.md)
+
+### Installation and use
+
+**表面贴装技术在按键开关制造中的应用与挑战**
+
+Uses an indicator beside a pushbutton to discuss board space, component spacing and rework access.
+
+**surface mounting · board layout · rework**
+
+[中文原文](https://www.dghongju.com/newse/993.html) · 2023-08-15 · Related reading · [Envelope, height and terminal pitch of PCB pushbuttons](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pcb-pushbutton-installation-dimensions.md)
+
+**按键开关的安装和使用**
+
+Illustrates how machine controls can follow the order of operation and where fastening checks fit into installation.
+
+**control panel · sequence · fastening**
+
+[中文原文](https://www.dghongju.com/newse/852.html) · 2023-04-24 · Related reading · [Terminal connection and panel retention for pushbuttons](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-terminal-versus-panel-mount.md)
+
+**按键开关的尺寸和安装方式**
+
+Check board footprint, internal clearance and terminal pitch separately.
+
+**outline · height · terminal pitch**
+
+[中文原文](https://www.hongju.com/Article/anjiankaiguandechicu.html) · 2023-03-10 · Cited passage · [Envelope, height and terminal pitch of PCB pushbuttons](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pcb-pushbutton-installation-dimensions.md)
+
+**Custom Wiring and Mounting Options for Push Button Switches: Meeting Diverse Industrial Needs**
+
+Compare pin and screw terminal connections and mounting options.
+
+**pins · screw terminals · mounting**
+
+[中文原文](https://www.dghongju.com/newse/1423.html) · 2025-10-16 · Cited passage · [Terminal connection and panel retention for pushbuttons](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-terminal-versus-panel-mount.md)
+
+[English source](https://en.dghongju.com/Custom-Wiring-and-Mounting-Options-for-Push-Button-Switches-Meeting-Diverse-Industrial-Needs.html) · 2025-10-16 · Related reading · [Terminal connection and panel retention for pushbuttons](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-terminal-versus-panel-mount.md)
+
+### Electrical performance
+
+**宏聚电子解析自锁按键开关的特点与电路切换原理**
+
+Distinguish contact and insulation resistance by the conductors being assessed.
+
+**contact resistance · insulation resistance · conductors**
+
+[中文原文](https://www.dghongju.com/newse/790.html) · 2023-02-08 · Cited passage · [Pushbutton resistance paths](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-resistance-paths.md)
+
+**按键开关的寿命、响应时间、线路配置与接线方式的深入探讨**
+
+Consider the interval between applying force and completing the state change.
+
+**switching time · applied force · response**
+
+[中文原文](https://www.dghongju.com/newse/1049.html) · 2023-10-09 · Cited passage · [Defining the switching interval](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-response-interval.md)
+
+**按键开关的工作原理与特性解析：探秘机械开关的运作奥秘**
+
+Explore mechanical contact bounce and filtering of brief signal fluctuations.
+
+**contact bounce · debouncing · signal**
+
+[中文原文](https://www.dghongju.com/newse/1064.html) · 2023-10-20 · Cited passage · [Pushbutton bounce and signal filtering](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-contact-filtering.md)
+
+### Selection and applications
+
+**手电筒按键开关的安全性和防误触功能**
+
+Compare physical and software lockout options for flashlights.
+
+**lockout · accidental operation · flashlight**
+
+[中文原文](https://www.hongju.com/Article/shoudiantonganjiankaig.html) · 2023-05-30 · Cited passage · [Control lockout in portable devices](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-lockout-options.md)
+
+### Mechanisms
+
+**按键开关内部结构和工作原理详解**
+
+Compare latching and release-to-reset mechanisms in a single button.
+
+**latching · reset · momentary**
+
+[中文原文](https://www.hongju.com/Article/anjiankaiguanneibuji.html) · 2023-01-04 · Related reading · [How a latching pushbutton changes and retains state](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/latching-pushbutton-states.md)
+
+**Design and Manufacturing: The Art of Engineering Highly Durable Mechanical Pushbutton Switches**
+
+Examine how the spring affects button return force and tactile feel.
+
+**spring · rebound force · feel**
+
+[English source](https://en.dghongju.com/Design-and-Manufacturing-The-Art-of-Engineering-Highly-Durable-Mechanical-Pushbutton-Switches.html) · 2024-06-28 · Related reading · [Comparing pushbutton feel with force–displacement curves](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-force-curve-comparison.md)
+
+### Fault analysis
+
+**Thermal Expansion-Induced Sealing Failure in Pushbutton Switches: Causes, Case Studies, and Design S**
+
+Investigate how differential expansion of plastic, rubber and metal affects a seal.
+
+**thermal expansion · sealing · mating surfaces**
+
+[English source](https://en.dghongju.com/Thermal-Expansion-Induced-Sealing-Failure-in-Pushbutton-Switches-Causes-Case-Studies-and-Design-S.html) · 2025-05-27 · Cited passage · [Thermal cycling and button seal failure](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/pushbutton-thermal-seal-failure.md)
+
 ## Other product families
 
 [Rocker switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/rocker-switches.md) · [Metal pushbutton switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/metal-pushbutton-switches.md) · [Tactile switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/tactile-switches.md) · [AC power inlet](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/ac-power-inlets.md) · [Fuse holder](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/fuse-holders.md)

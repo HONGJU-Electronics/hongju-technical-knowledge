@@ -92,6 +92,186 @@
 
 [宏聚机械视觉制作方法论](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/VISUAL-METHOD.zh-CN.md)
 
+## 官网技术文章目录
+
+[全部原文](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/ARTICLE-INDEX.zh-CN.md) · [数据集](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge/viewer/article_index/train)
+
+### 结构与原理
+
+**Rocker Switch Interlocking and Anti-misalignment Design: Key to Enhancing Product Safety and Reliabi**
+
+对比机械限位、电路联锁和软件逻辑，说明它们分别在哪一环节限制翘板操作。
+
+**联锁 · 机械限位 · 传感器**
+
+[English source](https://en.dghongju.com/Rocker-Switch-Interlocking-and-Anti-misalignment-Design-Key-to-Enhancing-Product-Safety-and-Reliabi.html) · 2024-04-18 · 引用段落 · [船型开关的机械联锁与电气联锁](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-interlock-paths.md)
+
+**弹簧之谜：深度解析翘板开关的机械弹簧原理**
+
+介绍弹簧形状、材质及按压手感之间的关系。
+
+**弹簧 · 触发力 · 触感**
+
+[English source](https://en.dghongju.com/The-Mystery-of-Springs-Unveiling-the-Mechanical-Spring-Principle-in-Rocker-Switches.html) · 2024-01-15 · 相关阅读 · [船型开关的翘板动作如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [船型开关如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.zh-CN.md) · [船型开关用在哪些场景](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.zh-CN.md)
+
+[中文原文](https://www.dghongju.com/newse/1163.html) · 2024-01-15 · 相关阅读 · [船型开关的翘板动作如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [船型开关如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.zh-CN.md) · [船型开关用在哪些场景](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.zh-CN.md)
+
+**翘板（船型）开关的适用场景和工作原理**
+
+沿翘板动作观察触点开闭和电路通断。
+
+**翘板 · 触点 · 通断**
+
+[中文原文](https://www.hongju.com/Article/qiaobanchuanxingkaiguan.html) · 2023-03-28 · 引用段落 · [船型开关的翘板动作如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [船型开关如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.zh-CN.md) · [船型开关用在哪些场景](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.zh-CN.md)
+
+**船型开关的密封结构设计：防水防尘技术与长期可靠性的系统化实现**
+
+聚焦开关与面板之间的外部密封界面。
+
+**密封圈 · 面板 · 接合面**
+
+[中文原文](https://www.dghongju.com/newse/1396.html) · 2025-05-20 · 引用段落 · [船型开关与面板之间的密封界面](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-panel-sealing-interface.md)
+
+### 材料与工艺
+
+**Technical Analysis of Rocker Switch Housing Design**
+
+从外壳承受按压力的路径出发，讨论加强筋、壁厚与安装方式的设计取舍。
+
+**外壳 · 加强筋 · 壁厚**
+
+[English source](https://en.dghongju.com/Technical-Analysis-of-Rocker-Switch-Housing-Design.html) · 2025-12-02 · 引用段落 · [船型开关外壳怎样承受按压力](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-housing-load-path.md)
+
+**高性能塑料在船型开关中的应用：提升极端温度下机械强度与可靠性**
+
+选材时分别考虑高温变形与低温冲击，文章以 PBT 和 PPS 为例。
+
+**塑料 · 热变形 · 低温冲击**
+
+[中文原文](https://www.dghongju.com/newse/1325.html) · 2024-09-19 · 相关阅读 · [船型开关外壳怎样承受按压力](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-housing-load-path.md)
+
+**Rocker Switch Contact Material Comparison: Silver, Gold, Nickel Plating — Pros, Cons, and Applicatio**
+
+从触点材料与表面镀层两个层面比较选材方案，涉及银、金和镍。
+
+**触点 · 镀层 · 基材**
+
+[English source](https://en.dghongju.com/Rocker-Switch-Contact-Material-Comparison-Silver-Gold-Nickel-Plating-Pros-Cons-and-Applicatio.html) · 2025-07-10 · 相关阅读 · [船型开关接触电阻的四线测量](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-contact-resistance-four-wire.md)
+
+**Corrosion-Resistant Material Selection and Design of Rocker Switches**
+
+梳理船型开关耐蚀选材与应用环境的关系。
+
+**腐蚀 · 选材 · 环境**
+
+[English source](https://en.dghongju.com/Corrosion-Resistant-Material-Selection-and-Design-of-Rocker-Switches.html) · 2023-12-01 · 相关阅读 · [船型开关外壳怎样承受按压力](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-housing-load-path.md)
+
+**智能制造时代的船型开关自动化生产与测试流程详解**
+
+以自动插端为例，检查端子方向和位置。
+
+**自动插端 · 视觉检查 · 方向**
+
+[中文原文](https://www.dghongju.com/newse/1395.html) · 2025-05-20 · 引用段落 · [船型开关装配中怎样识别端子反插](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-terminal-assembly.md)
+
+[English source](https://en.dghongju.com/Automated-Production-and-Testing-Processes-of-Rocker-Switches.html) · 2025-05-20 · 引用段落 · [船型开关接触电阻的四线测量](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-contact-resistance-four-wire.md)
+
+**Adaptability of Rocker Switch Housing Materials in Different Environments**
+
+比较壳体材料在高温和低温条件下的选材维度。
+
+**外壳 · 耐热 · 低温**
+
+[English source](https://en.dghongju.com/Adaptability-of-Rocker-Switch-Housing-Materials-in-Different-Environments.html) · 2025-09-03 · 相关阅读 · [船型开关外壳怎样承受按压力](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-housing-load-path.md)
+
+### 可靠性与寿命
+
+**Rocker Switch Housing Materials: Nylon, PC, PPO — Low Temperature Brittleness and Application Compar**
+
+以卡扣、盖板和翘板为例，介绍低温脆化对塑料件抗冲击能力的影响。
+
+**低温脆化 · 卡扣 · 冲击**
+
+[English source](https://en.dghongju.com/Rocker-Switch-Housing-Materials-Nylon-PC-PPO-Low-Temperature-Brittleness-and-Application-Compar.html) · 2025-07-10 · 相关阅读 · [频繁操作时船型开关的磨损部位](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-wear-points.md)
+
+**精准预测：翘板开关寿命评估与测试方法**
+
+介绍以温度或负载作为加速老化变量的思路。
+
+**加速老化 · 环境温度 · 负载**
+
+[中文原文](https://www.dghongju.com/newse/1258.html) · 2024-05-08 · 相关阅读 · [频繁操作时船型开关的磨损部位](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-wear-points.md)
+
+[English source](https://en.dghongju.com/Precise-Prediction-Rocker-Switch-Life-Assessment-and-Testing-Methods.html) · 2024-05-08 · 相关阅读 · [频繁操作时船型开关的磨损部位](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-wear-points.md)
+
+### 选型与应用
+
+**船型开关的用户体验：触感反馈、操作性能与LED指示灯设计**
+
+围绕不同环境光下的状态辨识，讨论指示灯亮度、颜色与功耗的选择。
+
+**指示灯 · 环境光 · 可见性**
+
+[中文原文](https://www.dghongju.com/newse/1198.html) · 2024-03-12 · 相关阅读 · [船型开关的翘板动作如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [船型开关如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.zh-CN.md) · [船型开关用在哪些场景](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.zh-CN.md)
+
+**带灯船型开关的设计与应用：霓虹灯与LED指示灯的全面对比**
+
+比较带灯船型开关的两种光源，选型时分别核对亮度、功耗和供电条件。
+
+**指示灯 · 霓虹灯 · LED**
+
+[中文原文](https://www.dghongju.com/newse/1422.html) · 2025-09-03 · 引用段落 · [船型开关指示灯选型](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-indicator-selection.md)
+
+[English source](https://en.dghongju.com/Design-of-Illuminated-Rocker-Switches-Neon-vs-LED-Indicators.html) · 2025-09-03 · 相关阅读 · [船型开关指示灯选型](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-indicator-selection.md)
+
+**船型开关小型化趋势：微型设计在便携设备中的应用与挑战**
+
+缩小开关外形时，还要检查相邻元件是否妨碍翘板操作。
+
+**小型化 · 布局 · 操作空间**
+
+[中文原文](https://www.dghongju.com/newse/1324.html) · 2024-09-19 · 引用段落 · [微型船型开关的操作空间](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-layout-clearance.md)
+
+### 故障分析
+
+**船型开关故障分析与预防、维护与保养：确保电子控制系统稳定运行**
+
+将切换异常分为电气和机械两条排查路径，分别检查接触与操作机构。
+
+**切换异常 · 弹簧 · 摇杆**
+
+[中文原文](https://www.dghongju.com/newse/1004.html) · 2023-08-23 · 引用段落 · [船型开关切换异常的排查路径](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-fault-paths.md)
+
+**保护无微不至：深度解析翘板开关的机械结构与防尘防水设计**
+
+从翘板操作不稳的现象入手，检查机械游隙。
+
+**游隙 · 定位 · 操作稳定性**
+
+[中文原文](https://www.dghongju.com/newse/1077.html) · 2023-10-31 · 引用段落 · [船型开关操作件机械游隙的检查](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-actuator-mechanical-play.md)
+
+### 电气性能
+
+**优化船型开关高负载与低接触电阻设计：确保工业应用中电气可靠性**
+
+从电流通过接触面时的发热切入，讨论接触电阻与负载的关系。
+
+**接触电阻 · 发热 · 负载**
+
+[中文原文](https://www.dghongju.com/newse/1370.html) · 2024-12-24 · 引用段落 · [负载下的船型开关触点发热](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-load-heating.md)
+
+[English source](https://en.dghongju.com/High-Load-and-Low-Contact-Resistance-Design-of-Rocker-Switches-for-Heavy-Duty-Applications.html) · 2024-12-24 · 相关阅读 · [负载下的船型开关触点发热](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-load-heating.md)
+
+### 安装与使用
+
+**船型开关的接线方法和注意事项**
+
+接线前先断电，区分单极与双极示例。端子定义须另查对应图纸。
+
+**接线 · 断电 · 极数**
+
+[中文原文](https://www.hongju.com/Article/chuanxingkaiguandeji.html) · 2023-04-04 · 相关阅读 · [船型开关的翘板动作如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/rocker-switch-contact-operation.md) · [船型开关如何改变触点状态](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-contact-state.zh-CN.md) · [船型开关用在哪些场景](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-rocker-switch-applications.zh-CN.md)
+
 ## 其他产品类别
 
 [普通按钮开关](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/pushbutton-switches.zh-CN.md) · [金属按钮开关](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/metal-pushbutton-switches.zh-CN.md) · [轻触开关](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/tactile-switches.zh-CN.md) · [AC 电源输入座](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/ac-power-inlets.zh-CN.md) · [保险丝座](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/fuse-holders.zh-CN.md)

@@ -50,6 +50,180 @@ Press the dome to bridge the fixed contacts. Release it and the dome springs bac
 
 [How we animate switch mechanisms](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/VISUAL-METHOD.md)
 
+## Official technical articles
+
+[All articles](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/ARTICLE-INDEX.md) · [Dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge/viewer/article_index/train)
+
+### Materials and manufacturing
+
+**防水轻触开关冲压及制造工艺流程**
+
+Distinguishes blank location, holding and die guidance in tooling for tactile switch parts.
+
+**stamping die · blank location · guide post**
+
+[中文原文](https://www.dghongju.com/newse/838.html) · 2023-04-14 · Cited passage · [Locating, holding and guiding in tactile switch stamping dies](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-stamping-die-guidance.md)
+
+**轻触开关的材料选择：优劣势和应用探究**
+
+Compare materials by processing difficulty and installation requirements.
+
+**material choice · processing · assembly**
+
+[中文原文](https://www.hongju.com/Article/qingchukaiguandecailiao.html) · 2023-05-26 · Related reading · [Locating, holding and guiding in tactile switch stamping dies](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-stamping-die-guidance.md)
+
+**Tactile Switch: Material Selection and Design for Durability and Reliability**
+
+Review material and design considerations for tactile switch durability.
+
+**material · endurance · design**
+
+[English source](https://en.dghongju.com/Tactile-Switch-Material-Selection-and-Design-for-Durability-and-Reliability.html) · 2024-02-27 · Related reading · [Elasticity loss and fatigue in tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-elastic-fatigue.md)
+
+**高温环境下轻触开关壳体材料的选择与热老化性能解析**
+
+Review housing selection and thermal ageing risks in hot environments.
+
+**housing · heat-resistant plastic · thermal ageing**
+
+[中文原文](https://www.dghongju.com/newse/1412.html) · 2025-07-23 · Related reading · [Tactile-switch endurance at set temperatures and rapid temperature changes](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-temperature-change-test.md)
+
+### Installation and use
+
+**带支架轻触开关的好处和性能**
+
+Introduces mounting tabs on bracketed tactile switches and distinguishes mechanical retention from signal connections.
+
+**bracket tab · side actuation · retention**
+
+[中文原文](https://www.hongju.com/Article/article-26651352471.html) · 2021-08-16 · Related reading · [Surface-mount and through-hole tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-smt-versus-through-hole.md)
+
+**轻触开关能否进行机械性的检测？**
+
+Review soldering stress when PCB conditions change.
+
+**PCB · thermal stress · soldering**
+
+[中文原文](https://www.dghongju.com/newse/839.html) · 2023-04-14 · Cited passage · [Evaluating soldering heat exposure for tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-solder-heat-evaluation.md)
+
+**装配轻触开关问题点**
+
+Check terminal loading and assembly conditions during soldering.
+
+**soldering · terminal load · assembly**
+
+[中文原文](https://www.dghongju.com/newse/768.html) · 2022-12-29 · Cited passage · [Terminal loading while soldering tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-terminal-loading-during-soldering.md)
+
+**Encapsulation Design and Protection Rating of Tactile Switches: Exploring Performance Enhancement an**
+
+Identify surface mount and through-hole terminations by package construction.
+
+**surface mount · through-hole · termination**
+
+[English source](https://en.dghongju.com/Encapsulation-Design-and-Protection-Rating-of-Tactile-Switches-Exploring-Performance-Enhancement-an.html) · 2024-03-27 · Cited passage · [Surface-mount and through-hole tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-smt-versus-through-hole.md)
+
+### Mechanisms
+
+**轻触开关主动复位原理详解**
+
+Follows a metal dome through actuation and return as pressure is applied and released.
+
+**metal dome · return · actuation**
+
+[中文原文](https://www.dghongju.com/newse/840.html) · 2023-04-17 · Related reading · [Bench operating force and installed feel of tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-force-and-installed-feel.md) · [How a tactile switch closes and returns](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-tactile-dome-operation.md) · [Tactile switch applications: a flashlight button](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-tactile-switch-applications.md)
+
+**东莞宏聚------轻触开关的组成材质分析**
+
+Identify the base, terminals, dome and cover of a tactile switch.
+
+**base · dome · cover**
+
+[中文原文](https://www.hongju.com/Article/donghongju------qing.html) · 2021-01-19 · Related reading · [Locating, holding and guiding in tactile switch stamping dies](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-stamping-die-guidance.md)
+
+### Testing and quality control
+
+**轻触开关的弹片分类和检测**
+
+Introduces dome geometry and fatigue under repeated operation, with references to ageing and salt-spray checks.
+
+**dome · fatigue · ageing test**
+
+[中文原文](https://www.hongju.com/Article/article-32261518051.html) · 2021-08-09 · Related reading · [Tactile switch life testing and environmental testing](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-life-testing.md)
+
+**轻触开关功能测试详解**
+
+Separate equipment and environmental requirements for life and humidity tests.
+
+**sampling · life test · humidity**
+
+[中文原文](https://www.dghongju.com/newse/889.html) · 2023-05-23 · Cited passage · [Tactile switch life testing and environmental testing](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-life-testing.md)
+
+**轻触开关的选型检查有何特殊的具体方法**
+
+Review solderability and contact resistance in relation to terminal plating.
+
+**terminals · silver plating · solderability**
+
+[中文原文](https://www.hongju.com/Article/qingchukaiguandexuan.html) · 2021-09-17 · Related reading · [Terminal loading while soldering tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-terminal-loading-during-soldering.md)
+
+**轻触开关各种性能测试说明**
+
+Review installed operating force and solder heat exposure separately.
+
+**operating force · installed feel · solder heat**
+
+[中文原文](https://www.dghongju.com/newse/887.html) · 2023-05-22 · Cited passage · [Bench operating force and installed feel of tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-force-and-installed-feel.md) · [Evaluating soldering heat exposure for tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-solder-heat-evaluation.md) · [How a tactile switch closes and returns](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-tactile-dome-operation.md) · [Tactile switch applications: a flashlight button](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/visual-tactile-switch-applications.md)
+
+### Reliability and service life
+
+**Application of sealing technology in waterproof design of tactile switches**
+
+Reviews seam seals and coatings, including the risk of reduced seal elasticity with age.
+
+**seal · seam · elastic ageing**
+
+[English source](https://en.dghongju.com/Application-of-sealing-technology-in-waterproof-design-of-tactile-switches.html) · 2024-07-04 · Related reading · [Tactile-switch endurance at set temperatures and rapid temperature changes](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-temperature-change-test.md)
+
+[中文原文](https://www.dghongju.com/newse/1285.html) · 2024-07-04 · Cited passage · [Inspecting tactile switch coatings](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-coating-inspection.md)
+
+**Enhancing the Mechanical Lifespan of Tactile Switches: Innovative Materials and Design Optimization**
+
+Review ageing of spring and contact materials over time.
+
+**spring · contact material · ageing**
+
+[中文原文](https://www.dghongju.com/newse/1373.html) · 2025-01-07 · Cited passage · [Elasticity loss and fatigue in tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-elastic-fatigue.md)
+
+[English source](https://en.dghongju.com/Enhancing-the-Mechanical-Lifespan-of-Tactile-Switches-Innovative-Materials-and-Design-Optimization.html) · 2025-01-07 · Related reading · [Elasticity loss and fatigue in tactile switches](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-elastic-fatigue.md)
+
+**How Contact Materials Impact the Electrical Life of Tactile Switches — Effects of Silver, Gold, and**
+
+Relate contact materials and plating to electrical life under load.
+
+**electrical life · load · plating**
+
+[English source](https://en.dghongju.com/How-Contact-Materials-Impact-the-Electrical-Life-of-Tactile-Switches-Effects-of-Silver-Gold-and.html) · 2025-07-23 · Cited passage · [Load conditions for tactile switch electrical life](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-electrical-life-context.md)
+
+[中文原文](https://www.dghongju.com/newse/1411.html) · 2025-07-23 · Related reading · [Tactile switch life testing and environmental testing](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-life-testing.md)
+
+**轻触开关的耐久性测试与温度范围测试**
+
+Distinguish endurance at a fixed temperature from rapid temperature change checks.
+
+**constant-temperature endurance · temperature change · function**
+
+[中文原文](https://www.dghongju.com/newse/1082.html) · 2023-11-06 · Cited passage · [Tactile-switch endurance at set temperatures and rapid temperature changes](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-temperature-change-test.md)
+
+### Electrical performance
+
+**低电流、低电压操作的轻触开关技术创新与应用**
+
+Explore the role of contact materials and mechanical design in low-current switching.
+
+**low current · contacts · mechanism**
+
+[中文原文](https://www.dghongju.com/newse/1299.html) · 2024-08-02 · Related reading · [Tactile switch life testing and environmental testing](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/topics/tactile-switch-life-testing.md)
+
 ## Other product families
 
 [Rocker switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/rocker-switches.md) · [Pushbutton switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/pushbutton-switches.md) · [Metal pushbutton switch](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/metal-pushbutton-switches.md) · [AC power inlet](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/ac-power-inlets.md) · [Fuse holder](https://github.com/HONGJU-Electronics/hongju-technical-knowledge/blob/main/fuse-holders.md)
